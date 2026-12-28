@@ -24,16 +24,31 @@
 - **Web experiments** — building and tinkering with [nakocloud.net](https://nakocloud.net).
 - **Off the keyboard** — games, cats and keeping an old Volvo alive.
 
-### A few projects
+### Projects
 
-| | Project | What it does |
-| :---: | :--- | :--- |
-| <img src="assets/icons/package-menu.svg" alt="" width="36" height="36" /> | [package-menu](https://github.com/ajsem1337/package-menu) | A terminal UI for browsing, installing and removing Arch Linux packages. |
-| <img src="assets/icons/system-menu.svg" alt="" width="36" height="36" /> | [System Menu](https://github.com/ajsem1337/system-menu) | A Noctalia launcher for your package manager, system monitor and terminal, with system information. |
-| <img src="assets/icons/vice-mission-replay.svg" alt="" width="36" height="36" /> | [Mission & Moments Replay](https://github.com/ajsem1337/vice-mission-replay) | Replay finished GTA VI story missions in PengVIn on Linux. A port of the mod by bwcon. |
-| <img src="assets/icons/launch-profiles.svg" alt="" width="36" height="36" /> | [Launch Profiles](https://github.com/ajsem1337/launch-profiles) | Several launch options for one Steam title, with Millennium. |
-| <img src="assets/icons/Steam-License-Cleanup.svg" alt="" width="36" height="36" /> | [Steam License Cleanup](https://github.com/ajsem1337/Steam-License-Cleanup) | Review and remove unwanted free Steam licenses. |
-| <img src="assets/icons/CustomCursorInstaller.svg" alt="" width="36" height="36" /> | [Custom Cursor Installer](https://github.com/ajsem1337/CustomCursorInstaller) | Install a Windows cursor scheme for your account in one go, without admin rights. |
+<p>
+  <a href="https://github.com/ajsem1337/package-menu"><img src="assets/icons/package-menu.svg" alt="" width="48" height="48" align="left" hspace="12" /></a>
+  <a href="https://github.com/ajsem1337/package-menu"><b>package-menu</b></a><br />
+  Browse, install, update and remove Arch Linux packages from the terminal.
+</p>
+
+<p>
+  <a href="https://github.com/ajsem1337/system-menu"><img src="assets/icons/system-menu.svg" alt="" width="48" height="48" align="left" hspace="12" /></a>
+  <a href="https://github.com/ajsem1337/system-menu"><b>System Menu</b></a><br />
+  A Noctalia bar menu for your package manager, system monitor and terminal.
+</p>
+
+<p>
+  <a href="https://github.com/ajsem1337/vice-mission-replay"><img src="assets/icons/vice-mission-replay.svg" alt="" width="48" height="48" align="left" hspace="12" /></a>
+  <a href="https://github.com/ajsem1337/vice-mission-replay"><b>Mission &amp; Moments Replay</b></a><br />
+  Replay finished GTA VI story missions in PengVIn on Linux. A port of the mod by bwcon.
+</p>
+
+<p>
+  <a href="https://github.com/ajsem1337/launch-profiles"><img src="assets/icons/launch-profiles.svg" alt="" width="48" height="48" align="left" hspace="12" /></a>
+  <a href="https://github.com/ajsem1337/launch-profiles"><b>Launch Profiles</b></a><br />
+  Several launch options for one Steam title, with Millennium.
+</p>
 
 ### Found and reported
 
