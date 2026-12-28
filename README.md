@@ -34,6 +34,13 @@
 | [Steam License Cleanup](https://github.com/ajsem1337/Steam-License-Cleanup) | Review and remove unwanted free Steam licenses. |
 | [Custom Cursor Installer](https://github.com/ajsem1337/CustomCursorInstaller) | Install a Windows cursor scheme for your account in one go, without admin rights. |
 
+### Found and reported
+
+| Project | What was wrong |
+| :--- | :--- |
+| [Wine](https://bugs.winehq.org/show_bug.cgi?id=60868) | Mapping memory got slower with every view a program kept open. Found while chasing low FPS in GTA VI on Linux, [fixed](https://gitlab.winehq.org/wine/wine/-/commit/3217449b1f719c8f7a73a6de768df536495ddcbf) in Wine 11.23. |
+| [dxil-spirv](https://github.com/HansKristian-Work/dxil-spirv/issues/388) | Some shaders could crash the converter with a stack overflow. Fixed. |
+
 ### Feeding the snake
 
 <picture>
