@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  IT support by day. Linux, self-hosting and side projects after hours.<br />
+  IT support by day, side projects after hours.<br />
   Usually fixing something. Occasionally breaking it first. 🐈
 </p>
 
@@ -13,16 +13,25 @@
   <img src="https://img.shields.io/badge/fish-161B22?style=for-the-badge&amp;logo=fishshell&amp;logoColor=F2C9DC" alt="fish shell" />
 </p>
 
-<p align="center">
-  <a href="https://nakocloud.net">nakocloud.net ↗</a>
-</p>
-
 ### Things I work on
 
-- **Linux & self-hosting** — my desktop, services and whatever needs fixing next.
-- **Useful little tools** — diagnostics, scripts and automating repetitive chores.
-- **Web experiments** — building and tinkering with [nakocloud.net](https://nakocloud.net).
-- **Off the keyboard** — games, cats and keeping an old Volvo alive.
+<p>
+  <img src="assets/icons/self-hosting.svg" alt="" width="48" height="48" align="left" hspace="12" />
+  <b>Linux &amp; self-hosting</b><br />
+  My desktop, services and whatever needs fixing next.
+</p>
+
+<p>
+  <a href="https://nakocloud.net"><img src="assets/icons/nakocloud.svg" alt="" width="48" height="48" align="left" hspace="12" /></a>
+  <a href="https://nakocloud.net"><b>nakocloud.net</b></a><br />
+  My site with small browser tools, and a place to tinker.
+</p>
+
+<p>
+  <img src="assets/icons/volvo.svg" alt="" width="48" height="48" align="left" hspace="12" />
+  <b>Off the keyboard</b><br />
+  Games, cats and keeping an old Volvo alive.
+</p>
 
 ### Projects
 
