@@ -52,11 +52,23 @@
 
 ### Found and reported
 
-| Project | What was wrong |
-| :--- | :--- |
-| [Wine](https://bugs.winehq.org/show_bug.cgi?id=60868) | Mapping memory got slower with every view a program kept open. Found while chasing low FPS in GTA VI on Linux, [fixed](https://gitlab.winehq.org/wine/wine/-/commit/3217449b1f719c8f7a73a6de768df536495ddcbf) in Wine 11.23. |
-| [Wine](https://bugs.winehq.org/show_bug.cgi?id=60892) | A guard page right above a thread's stack was treated as part of the stack, so programs never got its exception. A regression, [fixed](https://gitlab.winehq.org/wine/wine/-/commit/45d4eab6918b221e639767c68928ae9141435e62) in Wine 12.0-rc3. |
-| [dxil-spirv](https://github.com/HansKristian-Work/dxil-spirv/issues/388) | Some shaders could crash the converter with a stack overflow. Fixed. |
+<p>
+  <a href="https://bugs.winehq.org/show_bug.cgi?id=60868"><img src="assets/icons/wine.svg" alt="" width="48" height="48" align="left" hspace="12" /></a>
+  <a href="https://bugs.winehq.org/show_bug.cgi?id=60868"><b>Wine: slow memory mapping</b></a><br />
+  Got slower with every open view. Found through low FPS in GTA VI, <a href="https://gitlab.winehq.org/wine/wine/-/commit/3217449b1f719c8f7a73a6de768df536495ddcbf">fixed</a> in Wine 11.23.
+</p>
+
+<p>
+  <a href="https://bugs.winehq.org/show_bug.cgi?id=60892"><img src="assets/icons/wine.svg" alt="" width="48" height="48" align="left" hspace="12" /></a>
+  <a href="https://bugs.winehq.org/show_bug.cgi?id=60892"><b>Wine: missed guard page exception</b></a><br />
+  A page right above a thread's stack counted as the stack. <a href="https://gitlab.winehq.org/wine/wine/-/commit/45d4eab6918b221e639767c68928ae9141435e62">Fixed</a> in Wine 12.0-rc3.
+</p>
+
+<p>
+  <a href="https://github.com/HansKristian-Work/dxil-spirv/issues/388"><img src="assets/icons/dxil-spirv.svg" alt="" width="48" height="48" align="left" hspace="12" /></a>
+  <a href="https://github.com/HansKristian-Work/dxil-spirv/issues/388"><b>dxil-spirv: stack overflow</b></a><br />
+  Some shaders could crash the converter. Fixed the same day.
+</p>
 
 ### Feeding the snake
 
