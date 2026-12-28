@@ -4,49 +4,36 @@
 
 <p align="center">
   IT support by day. Linux, self-hosting and side projects after hours.<br />
-  Usually fixing something. Occasionally breaking it first. 🐈<br />
-  Off the keyboard: games, cats and keeping an old Volvo alive.
+  Usually fixing something. Occasionally breaking it first. 🐈
 </p>
 
 <p align="center">
-  <a href="https://www.kernel.org/"><img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&amp;logo=linux&amp;logoColor=F2C9DC" alt="Linux" /></a>
-  <a href="https://archlinux.org/"><img src="https://img.shields.io/badge/Arch_Linux-161B22?style=for-the-badge&amp;logo=archlinux&amp;logoColor=F2C9DC" alt="Arch Linux" /></a>
-  <a href="https://fishshell.com/"><img src="https://img.shields.io/badge/fish-161B22?style=for-the-badge&amp;logo=fishshell&amp;logoColor=F2C9DC" alt="fish shell" /></a>
-  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&amp;logo=docker&amp;logoColor=F2C9DC" alt="Docker" /></a>
+  <img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&amp;logo=linux&amp;logoColor=F2C9DC" alt="Linux" />
+  <img src="https://img.shields.io/badge/Arch_Linux-161B22?style=for-the-badge&amp;logo=archlinux&amp;logoColor=F2C9DC" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/fish-161B22?style=for-the-badge&amp;logo=fishshell&amp;logoColor=F2C9DC" alt="fish shell" />
 </p>
 
 <p align="center">
   <a href="https://nakocloud.net">nakocloud.net ↗</a>
 </p>
 
-### Projects
+### Things I work on
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ajsem1337/package-menu"><img src="assets/projects/package-menu.svg" alt="package-menu" width="100%" /></a><br />
-      Browse, install, update, downgrade and remove Arch Linux packages.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ajsem1337/system-menu"><img src="assets/projects/system-menu.svg" alt="System Menu" width="100%" /></a><br />
-      A Noctalia bar menu for your terminal, system monitor and package manager.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ajsem1337/launch-profiles"><img src="assets/projects/launch-profiles.svg" alt="Launch Profiles" width="100%" /></a><br />
-      A Millennium plugin that lets Steam ask how to start a title.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ajsem1337/vice-mission-replay"><img src="assets/projects/vice-mission-replay.svg" alt="Mission &amp; Moments Replay" width="100%" /></a><br />
-      Native PengVIn port of the mission replay mod by bwcon.
-    </td>
-  </tr>
-</table>
+- **Linux & self-hosting** — my desktop, services and whatever needs fixing next.
+- **Useful little tools** — diagnostics, scripts and automating repetitive chores.
+- **Web experiments** — building and tinkering with [nakocloud.net](https://nakocloud.net).
+- **Off the keyboard** — games, cats and keeping an old Volvo alive.
 
-Smaller ones: [Custom Cursor Installer](https://github.com/ajsem1337/CustomCursorInstaller) for Windows,
-[Steam License Cleanup](https://github.com/ajsem1337/Steam-License-Cleanup), [Amuse local widget](https://github.com/ajsem1337/amuse-local-widget) for OBS
-and [avatars from initials](https://github.com/ajsem1337/avatary-canon).
+### A few projects
+
+| | Project | What it does |
+| :---: | :--- | :--- |
+| <img src="assets/icons/package-menu.svg" alt="" width="36" height="36" /> | [package-menu](https://github.com/ajsem1337/package-menu) | A terminal UI for browsing, installing and removing Arch Linux packages. |
+| <img src="assets/icons/system-menu.svg" alt="" width="36" height="36" /> | [System Menu](https://github.com/ajsem1337/system-menu) | A Noctalia launcher for your package manager, system monitor and terminal, with system information. |
+| <img src="assets/icons/vice-mission-replay.svg" alt="" width="36" height="36" /> | [Mission & Moments Replay](https://github.com/ajsem1337/vice-mission-replay) | Replay finished GTA VI story missions in PengVIn on Linux. A port of the mod by bwcon. |
+| <img src="assets/icons/launch-profiles.svg" alt="" width="36" height="36" /> | [Launch Profiles](https://github.com/ajsem1337/launch-profiles) | Several launch options for one Steam title, with Millennium. |
+| <img src="assets/icons/Steam-License-Cleanup.svg" alt="" width="36" height="36" /> | [Steam License Cleanup](https://github.com/ajsem1337/Steam-License-Cleanup) | Review and remove unwanted free Steam licenses. |
+| <img src="assets/icons/CustomCursorInstaller.svg" alt="" width="36" height="36" /> | [Custom Cursor Installer](https://github.com/ajsem1337/CustomCursorInstaller) | Install a Windows cursor scheme for your account in one go, without admin rights. |
 
 ### Found and reported
 
