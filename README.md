@@ -4,7 +4,8 @@
 
 <p align="center">
   IT support by day. Linux, self-hosting and side projects after hours.<br />
-  Usually fixing something. Occasionally breaking it first. 🐈
+  Usually fixing something. Occasionally breaking it first. 🐈<br />
+  Off the keyboard: games, cats and keeping an old Volvo alive.
 </p>
 
 <p align="center">
@@ -18,21 +19,34 @@
   <a href="https://nakocloud.net">nakocloud.net ↗</a>
 </p>
 
-### Things I work on
+### Projects
 
-- **Linux & self-hosting** — my desktop, services and whatever needs fixing next.
-- **Useful little tools** — diagnostics, scripts and automating repetitive chores.
-- **Web experiments** — building and tinkering with [nakocloud.net](https://nakocloud.net).
-- **Off the keyboard** — games, cats and keeping an old Volvo alive.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ajsem1337/package-menu"><img src="assets/projects/package-menu.svg" alt="package-menu" width="100%" /></a><br />
+      Browse, install, update, downgrade and remove Arch Linux packages.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ajsem1337/system-menu"><img src="assets/projects/system-menu.svg" alt="System Menu" width="100%" /></a><br />
+      A Noctalia bar menu for your terminal, system monitor and package manager.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ajsem1337/launch-profiles"><img src="assets/projects/launch-profiles.svg" alt="Launch Profiles" width="100%" /></a><br />
+      A Millennium plugin that lets Steam ask how to start a title.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ajsem1337/vice-mission-replay"><img src="assets/projects/vice-mission-replay.svg" alt="Mission &amp; Moments Replay" width="100%" /></a><br />
+      Native PengVIn port of the mission replay mod by bwcon.
+    </td>
+  </tr>
+</table>
 
-### A few projects
-
-| Project | What it does |
-| :--- | :--- |
-| [package-menu](https://github.com/ajsem1337/package-menu) | A terminal UI for browsing, installing and removing Arch Linux packages. |
-| [System Menu](https://github.com/ajsem1337/system-menu) | A Noctalia launcher for your package manager, system monitor and terminal, with system information. |
-| [Steam License Cleanup](https://github.com/ajsem1337/Steam-License-Cleanup) | Review and remove unwanted free Steam licenses. |
-| [Custom Cursor Installer](https://github.com/ajsem1337/CustomCursorInstaller) | Install a Windows cursor scheme for your account in one go, without admin rights. |
+Smaller ones: [Custom Cursor Installer](https://github.com/ajsem1337/CustomCursorInstaller) for Windows,
+[Steam License Cleanup](https://github.com/ajsem1337/Steam-License-Cleanup), [Amuse local widget](https://github.com/ajsem1337/amuse-local-widget) for OBS
+and [avatars from initials](https://github.com/ajsem1337/avatary-canon).
 
 ### Found and reported
 
